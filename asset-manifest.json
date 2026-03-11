@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/raj-silver-shine/static/css/main.a25b7475.css",
+    "main.js": "/raj-silver-shine/static/js/main.e58ae351.js",
+    "static/media/hero-video.mp4": "/raj-silver-shine/static/media/hero-video.6113d83b591f7ece6381.mp4",
+    "static/media/glass1.jpg": "/raj-silver-shine/static/media/glass1.5c9a5258f4f6188958cb.jpg",
+    "static/media/about.jpg": "/raj-silver-shine/static/media/about.801fd025d012c85aa85e.jpg",
+    "static/media/glass10.jpg": "/raj-silver-shine/static/media/glass10.285498c53844fb314d57.jpg",
+    "static/media/glass6.jpg": "/raj-silver-shine/static/media/glass6.ca89a0285f886abd7ecc.jpg",
+    "static/media/glass4.jpg": "/raj-silver-shine/static/media/glass4.9fb8f13e2e4883f9e257.jpg",
+    "static/media/glass5.jpg": "/raj-silver-shine/static/media/glass5.cfd08786a48759c180ba.jpg",
+    "static/media/glass8.jpg": "/raj-silver-shine/static/media/glass8.dbbfefd7c8ac0ff837b2.jpg",
+    "static/media/glass3.jpg": "/raj-silver-shine/static/media/glass3.fa642369dfc63e77b74f.jpg",
+    "static/media/glass9.jpg": "/raj-silver-shine/static/media/glass9.7fbb9bc80e2d6de8d06c.jpg",
+    "static/media/bootstrap-icons.woff?": "/raj-silver-shine/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/raj-silver-shine/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/glass7.jpg": "/raj-silver-shine/static/media/glass7.dcc632f61ab6db150eec.jpg",
+    "static/media/glass2.jpg": "/raj-silver-shine/static/media/glass2.33bdfb0ee3f43b956270.jpg",
+    "static/media/window.jpg": "/raj-silver-shine/static/media/window.0821c0e3b09ab14f473e.jpg",
+    "index.html": "/raj-silver-shine/index.html",
+    "main.a25b7475.css.map": "/raj-silver-shine/static/css/main.a25b7475.css.map",
+    "main.e58ae351.js.map": "/raj-silver-shine/static/js/main.e58ae351.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a25b7475.css",
+    "static/js/main.e58ae351.js"
+  ]
+}
